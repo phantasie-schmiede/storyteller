@@ -1,6 +1,6 @@
 {
   "name": "storyteller",
-  "version": "1.0.0",
+  "version": "0.1.1",
   "description": "Blog-like way of publishing content with page browser",
   "scripts": {
     "fix:classes": "node .Build/vendor/psbits/qa/Resources/Quality/lint-class-attributes.mjs",
