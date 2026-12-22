@@ -19,15 +19,10 @@ use PSBits\Foundation\Attribute\TCA\Ctrl;
 use TYPO3\CMS\Extbase\DomainObject\AbstractEntity;
 use TYPO3\CMS\Extbase\Persistence\ObjectStorage;
 
-/**
- * Class Chapter
- *
- * @package PSBits\Storyteller\Domain\Model
- */
 #[Ctrl(label: 'title', searchFields: ['title'])]
 class Chapter extends AbstractEntity
 {
-    public const SLUG_GENEREATOR_OPTIONS = [
+    public const array SLUG_GENEREATOR_OPTIONS = [
         'fields'               => [
             'title',
             'nav_title',
@@ -35,8 +30,8 @@ class Chapter extends AbstractEntity
         'fieldSeparator'       => '/',
         'prefixParentPageSlug' => true,
         'replacements'         => [
-            '/' => '',
             '.' => '-',
+            '/' => '',
         ],
     ];
 
