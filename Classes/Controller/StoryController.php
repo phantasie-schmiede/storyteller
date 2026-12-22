@@ -18,11 +18,6 @@ use PSBits\Storyteller\Domain\Repository\StoryRepository;
 use Psr\Http\Message\ResponseInterface;
 use TYPO3\CMS\Extbase\Mvc\Controller\ActionController;
 
-/**
- * Class StoryController
- *
- * @package PSBits\Storyteller\Controller
- */
 class StoryController extends ActionController
 {
     public function __construct(
@@ -42,7 +37,7 @@ class StoryController extends ActionController
                 actionName: 'show',
                 arguments: [
                     'story' => $story,
-                ]
+                ],
             );
         }
 
@@ -65,10 +60,10 @@ class StoryController extends ActionController
         }
 
         $this->view->assignMultiple([
-            'story'           => $story,
             'currentChapter'  => $currentChapter,
             'nextChapter'     => $nextChapter,
             'previousChapter' => $previousChapter,
+            'story'           => $story,
         ]);
 
         return $this->htmlResponse();

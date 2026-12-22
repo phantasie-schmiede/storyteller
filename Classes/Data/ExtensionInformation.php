@@ -11,18 +11,17 @@ declare(strict_types=1);
 
 namespace PSBits\Storyteller\Data;
 
+use InvalidArgumentException;
 use PSBits\Foundation\Data\AbstractExtensionInformation;
 use PSBits\Foundation\Data\PluginConfiguration;
 use PSBits\Storyteller\Controller\StoryController;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 
-/**
- * Class ExtensionInformation
- *
- * @package PSBits\Storyteller\Data
- */
 class ExtensionInformation extends AbstractExtensionInformation
 {
+    /**
+     * @throws InvalidArgumentException
+     */
     public function __construct()
     {
         parent::__construct();
@@ -30,8 +29,8 @@ class ExtensionInformation extends AbstractExtensionInformation
             GeneralUtility::makeInstance(
                 PluginConfiguration::class,
                 controllers: [StoryController::class],
-                name       : 'Storyteller'
-            )
+                name       : 'Storyteller',
+            ),
         );
     }
 }

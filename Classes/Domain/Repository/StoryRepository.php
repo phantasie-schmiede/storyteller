@@ -15,10 +15,7 @@ use PSBits\Storyteller\Domain\Model\Story;
 use TYPO3\CMS\Extbase\Persistence\Repository;
 
 /**
- * Class StoryRepository
- *
  * @extends Repository<Story>
- * @package PSBits\Storyteller\Domain\Repository
  */
 class StoryRepository extends Repository
 {
